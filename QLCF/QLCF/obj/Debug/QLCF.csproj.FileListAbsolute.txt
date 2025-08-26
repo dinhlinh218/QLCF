@@ -1,0 +1,72 @@
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\bin\Debug\QLCF.exe.config
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\bin\Debug\QLCF.exe
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\bin\Debug\QLCF.pdb
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.csprojResolveAssemblyReference.cache
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.frmMain.resources
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.Properties.Resources.resources
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.csproj.GenerateResource.Cache
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.exe
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.pdb
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\bin\Debug\BusinessLogicLayer.dll
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\bin\Debug\DataAccessLayer.dll
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\bin\Debug\BusinessLogicLayer.pdb
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\bin\Debug\DataAccessLayer.pdb
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.frmGoiMon.resources
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.ucLoaiMon.resources
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.ucMon.resources
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.frmHoaDon.resources
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.frmChinhSua.resources
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.ucThongKe.resources
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.ucCacMon.resources
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\bin\Debug\QLCF.exe.config
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.exe
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.pdb
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\bin\Debug\QLCF.exe
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\bin\Debug\QLCF.pdb
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\bin\Debug\BusinessLogicLayer.dll
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\bin\Debug\DataAccessLayer.dll
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\bin\Debug\BusinessLogicLayer.pdb
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\bin\Debug\DataAccessLayer.pdb
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.csprojResolveAssemblyReference.cache
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.frmChinhSua.resources
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.frmGoiMon.resources
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.frmHoaDon.resources
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.frmMain.resources
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.Properties.Resources.resources
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.ucCacMon.resources
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.ucLoaiMon.resources
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.ucMon.resources
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.ucThongKe.resources
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.csproj.GenerateResource.Cache
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.frmDangNhap.resources
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.frmDoiMatKhau.resources
+E:\University\3rd year\Project 1\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.ucNhanVien.resources
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.frmDangNhap.resources
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.frmDoiMatKhau.resources
+E:\University\3rd year\1st Project\Do-an-1\QLCF\QLCF\obj\Debug\QLCF.ucNhanVien.resources
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\bin\Debug\QLCF.exe.config
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\bin\Debug\QLCF.exe
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\bin\Debug\QLCF.pdb
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\bin\Debug\BusinessLogicLayer.dll
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\bin\Debug\DataAccessLayer.dll
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\bin\Debug\BusinessLogicLayer.pdb
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\bin\Debug\DataAccessLayer.pdb
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.csproj.AssemblyReference.cache
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.exe.config
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.frmChinhSua.resources
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.frmDangNhap.resources
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.frmDoiMatKhau.resources
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.frmGoiMon.resources
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.frmHoaDon.resources
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.frmMain.resources
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.Properties.Resources.resources
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.ucCacMon.resources
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.ucLoaiMon.resources
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.ucMon.resources
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.ucNhanVien.resources
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.ucThongKe.resources
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.csproj.GenerateResource.cache
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.csproj.CoreCompileInputs.cache
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.csproj.Up2Date
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.exe
+C:\Users\Acer\OneDrive\Máy tính\Do-an-1-master\QLCF\QLCF\obj\Debug\QLCF.pdb
